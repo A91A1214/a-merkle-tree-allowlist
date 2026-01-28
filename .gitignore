@@ -1,0 +1,20 @@
+# Hardhat files
+artifacts/
+cache/
+coverage/
+coverage.json
+typechain/
+typechain-types/
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Docker logs
+*.log
+
+# Misc
+.DS_Store
